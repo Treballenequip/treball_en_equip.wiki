@@ -1,5 +1,19 @@
 # Informe de la pràctica individual #
-En aquesta pràctica hem pogut assolir els següents objectius:
+## Introducció:
+
+En aquesta pràctica presentarem el projecte d'un joc web.
+El nostre joc web té com a temàtica un tema d'actualitat, la ruptura de la famosa parella d'en Gerard Piqué i la Shakira.
+L'objectiu d'aquest joc és senzill. El nostre protagonista és en Piqué. Com que ha tallat amb la Shakira està sent assetjat per periodistes.
+El mapa del joc consta de tres camins i el jugador podrà escollir en tot moment en quin dels camins posicionar-se.
+A cadascun dels camins podran aparèixer periodistes, si xoques amb algun d’ells et restaran un punt de vida, en
+tindràs 3 en total, i en arribar a 0 perdràs la partida.
+En Piqué cada vegada anirà més de pressa cosa que provocarà un augment en la dificultat.
+Quan en Piqué arribi a casa seva guanyaràs la partida.
+La partida durarà al voltant 5 min.
+Durant la partida apareixerà una màscara en un dels tres camins, si aconsegueixes recollir-la tindràs
+immunitat durant cert temps.
+
+## Parts de la implementació 
 ### Part de GitHub/Bas
 - [x] Crear organització, integrants i projecte
 - [ ] Crear les issues
@@ -35,6 +49,8 @@ En aquesta pràctica hem pogut assolir els següents objectius:
 
 
 
-## Conclusió:
+## Conclusió i problemes trobats:
 
+
+## Manual d'usuari:
  

@@ -67,3 +67,14 @@ immunitat durant cert temps.
 
 ## Manual d'usuari:
  
+Aquí es troba tota la informació que és necessària per poder jugar al joc.
+
+### Funcionament
+
+El protagonista camina tota l'estona cap endavant (lateral dret) i en el nivell, aniran apareixent obstacles que s'han d'esquivar.
+
+### Controls
+
+### Elements del joc
+
+### Detalls

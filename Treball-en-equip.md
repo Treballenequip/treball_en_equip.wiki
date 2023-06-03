@@ -32,13 +32,16 @@ immunitat durant cert temps.
       Creació del LOGO
 
          Problemes:
-                 He tingut alguns problemes per entendre i aplicar els punts adequats per poder dibuixar el LOGO, ja que les coordenades dels punts tenen 
-                 en compte que el (0,0) es troba a dalt a l'esquerra del "canvas" que s'ha escollit.
-                 Per altra banda, he tingut uns problemes amb el CSS i l'animació perquè sense voler, animava tant el logo com els botons, al final era 
-                 que, faltava un "}".
+                 He tingut alguns problemes per entendre i aplicar els punts adequats
+                 per poder dibuixar el LOGO, ja que les coordenades dels punts tenen 
+                 en compte que el (0,0) es troba a dalt a l'esquerra del "canvas" que
+                 s'ha escollit. Per altra banda, he tingut uns problemes amb el CSS i
+                 l'animació perquè sense voler, animava tant el logo com els botons,
+                 al final era que, faltava un "}".
 
          Conclusions:
-                 El codi SVG és bastant intuïtiu d'entendre, només que s'ha de tenir en compte que les coordenades són respecte de l'origen que es troba 
+                 El codi SVG és bastant intuïtiu d'entendre, només que s'ha de tenir
+                 en compte que les coordenades són respecte de l'origen que es troba 
                  a dalt a l'esquerra.
 
 

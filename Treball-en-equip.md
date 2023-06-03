@@ -5,7 +5,7 @@ En aquesta pràctica presentarem el projecte d'un joc web.
 El nostre joc web té com a temàtica un tema d'actualitat, la ruptura de la famosa parella d'en Gerard Piqué i la Shakira.
 L'objectiu d'aquest joc és senzill. El nostre protagonista és en Piqué. Com que ha tallat amb la Shakira està sent assetjat per periodistes.
 El mapa del joc consta de tres camins i el jugador podrà escollir en tot moment en quin dels camins posicionar-se.
-A cadascun dels camins podran aparèixer periodistes, si xoques amb algun d’ells et restaran un punt de vida, en
+A cadascun dels camins podran aparèixer periodistes, si xoques amb algun d’ells, et restaran un punt de vida, en
 tindràs 3 en total, i en arribar a 0 perdràs la partida.
 En Piqué cada vegada anirà més de pressa cosa que provocarà un augment en la dificultat.
 Quan en Piqué arribi a casa seva guanyaràs la partida.
@@ -29,7 +29,17 @@ immunitat durant cert temps.
 - [ ] Animació del Logo (Hover)
 - [ ] Estil coherent en tota la pràctica
 
-                 Breu explicació
+      Creació del LOGO
+
+         Problemes:
+                 He tingut alguns problemes per entendre i aplicar els punts adequats per poder dibuixar el LOGO, ja que les coordenades dels punts tenen 
+                 en compte que el (0,0) es troba a dalt a l'esquerra del "canvas" que s'ha escollit.
+                 Per altra banda, he tingut uns problemes amb el CSS i l'animació perquè sense voler, animava tant el logo com els botons, al final era 
+                 que, faltava un "}".
+
+         Conclusions:
+                 El codi SVG és bastant intuïtiu d'entendre, només que s'ha de tenir en compte que les coordenades són respecte de l'origen que es troba 
+                 a dalt a l'esquerra.
 
 
 ### Part programació

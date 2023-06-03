@@ -49,7 +49,6 @@ immunitat durant cert temps.
 - [ ] Menú principal amb Vue.js
 - [ ] Estil coherent en tot el joc
 - [ ] Implementar el joc en Phaser.io
-- [ ] Implementar un sistema de guardar i carregar partida.
 - [ ] Implementar menú de pausa (recomanable fer-ho amb Phaser.io)
 
                  Breu explicació

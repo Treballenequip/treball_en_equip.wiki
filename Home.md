@@ -1,1 +1,1 @@
-La wiki es troba a 
+La wiki es troba a [[Treball en equip](https://github.com/Treballenequip/treball_en_equip/wiki/Treball-en-equip)]

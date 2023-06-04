@@ -18,10 +18,7 @@ immunitat durant cert temps.
 - [x] Crear organització, integrants i projecte
 - [x] Crear les issues
 - [x] GitHub Pages i Bas
-- [ ] Wiki
-
-                 Breu explicació
-
+- [x] Wiki
 
 ### Part artística
 - [x] Logo amb SVG
@@ -71,11 +68,6 @@ immunitat durant cert temps.
 - [x] Demo del joc d'actualitat
 
                  Breu explicació
-
-
-
-## Conclusió i problemes trobats:
-
 
 ## Manual d'usuari:
  

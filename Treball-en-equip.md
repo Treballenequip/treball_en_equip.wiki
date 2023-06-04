@@ -50,6 +50,9 @@ immunitat durant cert temps.
 - [ ] Estil coherent en tot el joc
 - [ ] Implementar el joc en Phaser.io
 
+   Per fer el joc en Phaser.io, hem agafat molta documentació de la pàgina oficial de Phaser, on tenen un apartat d'exemples que ens ha ajudat molt, com per exemple a què la càmera segueixi un sprite tota l'estona, a gestionar spritesheet, entre d'altes. També ens hem basat molt en el codi que se'ns va proporcionar al Moodle, ja que compartíem molts elements similars. Un dels problemes que hem tingut va ser trobar un mètode per canviar de carril a l'hora de moure el personatge, perquè ens fèiem una mica d'embolic amb les posicions.
+
+
        - Implementar vides
        - Implementar periodistes
        - Implementar quan guanyes/perds

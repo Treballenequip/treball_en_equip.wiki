@@ -84,6 +84,12 @@ El protagonista camina tota l'estona cap endavant (lateral dret) i en el nivell,
 
 ### Controls
 
-### Elements del joc
+Els controls són bastant senzills, són els següents:
 
-### Detalls
+- Fletxa de la dreta fa que el personatge vagi al carril de baix del tot.
+- Fletxa esquerra fa que el personatge vagi al carri de dalt.
+- Fletxa cap a baix per anar al carril del centre.
+
+Altres controls:
+
+- Botó "ESC" per obrir el menú de pausa.

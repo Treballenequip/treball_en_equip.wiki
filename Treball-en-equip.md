@@ -67,8 +67,6 @@ immunitat durant cert temps.
 ### Part de disseny
 - [x] Demo del joc d'actualitat
 
-                 Breu explicació
-
 ## Manual d'usuari:
  
 Aquí es troba tota la informació que és necessària per poder jugar al joc.

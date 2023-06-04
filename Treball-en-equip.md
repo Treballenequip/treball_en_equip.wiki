@@ -16,7 +16,7 @@ immunitat durant cert temps.
 ## Parts de la implementació 
 ### Part de GitHub/Bas
 - [x] Crear organització, integrants i projecte
-- [ ] Crear les issues
+- [x] Crear les issues
 - [ ] GitHub Pages i Bas
 - [ ] Wiki
 
@@ -24,10 +24,10 @@ immunitat durant cert temps.
 
 
 ### Part artística
-- [ ] Logo amb SVG
-- [ ] Logo programat amb xml
-- [ ] Animació del Logo (Hover)
-- [ ] Estil coherent en tota la pràctica
+- [x] Logo amb SVG
+- [x] Logo programat amb xml
+- [x] Animació del Logo (Hover)
+- [x] Estil coherent en tota la pràctica
 
       Creació del LOGO
 
@@ -46,7 +46,7 @@ immunitat durant cert temps.
 
 
 ### Part programació
-- [ ] Menú principal amb Vue.js
+- [x] Menú principal amb Vue.js
 - [ ] Estil coherent en tot el joc
 - [ ] Implementar el joc en Phaser.io
 
@@ -54,9 +54,14 @@ immunitat durant cert temps.
        - Implementar periodistes
        - Implementar quan guanyes/perds
 
-- [ ] Implementar menú de pausa (recomanable fer-ho amb Phaser.io)
+- [x] Implementar menú de pausa (recomanable fer-ho amb Phaser.io)
 
-                 Breu explicació
+                 Per fer el menú de pausa he fet en el joc principal una petita funció que,
+                 quan es prem la tecla "ESC" s'atura el joc i apareix el menú, pausa. Aquest
+                 menú es troba en una escena anomenada "PauseMenu" on hi ha els dos botons i
+                 el títol. (Es pot trobar en el mateix arxiu del joc a sota del tot) Per una
+                 banda, tenim el botó "restart" que reinicia la partida, per altra banda,
+                 tenim el botó "resume" que torna al joc per on estava.
 
 
 ### Part de disseny
